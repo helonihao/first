@@ -1,0 +1,6 @@
+﻿user_id,timestamp,action,content,category,content_length,has_valid_time,date,hour
+U001,2026-06-02 09:15:00,chat,嗯嗯那个帮我把 文档 导出成 PDF 吧!,communication,21,True,2026-06-02,9
+U001,2026-06-02 09:16:00,chat,啊不是 word 是 wps 啦,communication,16,True,2026-06-02,9
+U002,2026-06-02 10:00:00,click,设置->隐私->清除缓存,operation,12,True,2026-06-02,10
+U004,2026-06-02 14:30:00,voice,然后帮我查一下那个麒麟系统怎么装驱动,communication,18,True,2026-06-02,14
+U003,,chat,呃就是能不能别每次弹窗啊,communication,12,False,,

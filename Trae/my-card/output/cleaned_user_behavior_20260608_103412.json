@@ -1,0 +1,57 @@
+[
+  {
+    "user_id": "U001",
+    "timestamp": "2026-06-02 09:15:00",
+    "action": "chat",
+    "content": "嗯嗯那个帮我把 文档 导出成 PDF 吧!",
+    "category": "communication",
+    "content_length": 21,
+    "has_valid_time": true,
+    "date": "2026-06-02",
+    "hour": 9
+  },
+  {
+    "user_id": "U001",
+    "timestamp": "2026-06-02 09:16:00",
+    "action": "chat",
+    "content": "啊不是 word 是 wps 啦",
+    "category": "communication",
+    "content_length": 16,
+    "has_valid_time": true,
+    "date": "2026-06-02",
+    "hour": 9
+  },
+  {
+    "user_id": "U002",
+    "timestamp": "2026-06-02 10:00:00",
+    "action": "click",
+    "content": "设置->隐私->清除缓存",
+    "category": "operation",
+    "content_length": 12,
+    "has_valid_time": true,
+    "date": "2026-06-02",
+    "hour": 10
+  },
+  {
+    "user_id": "U004",
+    "timestamp": "2026-06-02 14:30:00",
+    "action": "voice",
+    "content": "然后帮我查一下那个麒麟系统怎么装驱动",
+    "category": "communication",
+    "content_length": 18,
+    "has_valid_time": true,
+    "date": "2026-06-02",
+    "hour": 14
+  },
+  {
+    "user_id": "U003",
+    "timestamp": null,
+    "action": "chat",
+    "content": "呃就是能不能别每次弹窗啊",
+    "category": "communication",
+    "content_length": 12,
+    "has_valid_time": false,
+    "date": null,
+    "hour": null
+  }
+]
