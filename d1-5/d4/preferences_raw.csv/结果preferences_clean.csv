@@ -1,0 +1,7 @@
+uid,pref_key,pref_id,pref_value,version,note
+u001,output_style,P2,详细、带数据表格,v2,用户纠正 @@@
+u002,emoji_policy,P3,禁用,v1,句首有 呃…就是…
+u003,driver_update_entry,P12,驱动管理器,v2,用户纠正，需覆盖旧知识
+u003,search_scope,P4,麒麟系统/驱动,v1,含错别字 奇麟
+u005,meeting_minutes_format,P7,三段式：背景、决定、待办,v1,用户明确要求记住
+u006,privacy_policy,P10,不保存测试手机号,v1,从 S105 抽取

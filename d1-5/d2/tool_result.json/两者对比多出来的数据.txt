@@ -1,0 +1,18 @@
+def evaluate_effect(status, output):
+        if status != "success":
+            return "bad"
+        # 注意：使用英文双引号，关键词用小写
+        negative_keywords = ["error", "fail", "exception", "timeout", "unavailable", "无法", "失败"]
+        output_lower = output.lower()
+        if any(kw in output_lower for kw in negative_keywords):
+            return "warning"
+        return "good"
+
+  latency_raw = item.get('latency_ms', 0)
+        if isinstance(latency_raw, str):
+            try:
+                latency_ms = int(latency_raw)
+            except ValueError:
+                latency_ms = 0
+        else:
+            latency_ms = latency_raw if isinstance(latency_raw, (int, float)) else 0

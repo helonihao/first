@@ -1,0 +1,6 @@
+﻿序号,角色,内容,类型
+1,user,嗯，帮我把月报导出成 PDF，简洁一点。,message
+2,tool,exported: /home/***/月报.pdf 。,message
+3,user,刚才说错了，这次要详细版，不代表以后都这样。,message
+4,user,我的邮箱是 demo@***，别记下来。,message
+5,knowledge,麒麟系统驱动更新入口可能与版本有关，需要记录证据来源。,knowledge

@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "source": "对话清洗",
+    "timestamp": "20260608_102447",
+    "total_messages": 5,
+    "interactions": 1,
+    "knowledge_items": 1
+  },
+  "cleaned_content": [
+    "用户：嗯，帮我把月报导出成 PDF，简洁一点。",
+    "工具：exported: /home/***/月报.pdf 。",
+    "用户：刚才说错了，这次要详细版，不代表以后都这样。",
+    "用户：我的邮箱是 demo@***，别记下来。",
+    "知识：麒麟系统驱动更新入口可能与版本有关，需要记录证据来源。"
+  ],
+  "conversation_structure": [
+    {
+      "role": "user",
+      "content": "嗯，帮我把月报导出成 PDF，简洁一点。",
+      "type": "message"
+    },
+    {
+      "role": "tool",
+      "content": "exported: /home/***/月报.pdf 。",
+      "type": "message"
+    },
+    {
+      "role": "user",
+      "content": "刚才说错了，这次要详细版，不代表以后都这样。",
+      "type": "message"
+    },
+    {
+      "role": "user",
+      "content": "我的邮箱是 demo@***，别记下来。",
+      "type": "message"
+    },
+    {
+      "role": "knowledge",
+      "content": "麒麟系统驱动更新入口可能与版本有关，需要记录证据来源。",
+      "type": "knowledge"
+    }
+  ],
+  "statistics": {
+    "total_lines": 5,
+    "user_count": 3,
+    "tool_count": 1,
+    "knowledge_items": 1,
+    "interactions": 1
+  }
+}
