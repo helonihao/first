@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: ai-code-helper
+  profiles:
+    active: local
+langchain4j:

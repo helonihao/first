@@ -1,0 +1,6 @@
+langchain4j:
+  community:
+    dashscope:
+      chat-model:
+        model-name: qwen-max
+        api-key: sk-ws-H.REIEYEH.vwpM.MEUCIQDR0hW8I7qWGIhiGDAIuU_rKQTalApDoed7-bRD1pgNOwIgPi7Urmq6lSu2XjKr7gg4xja37KoFhiM-fQQAZJs2wio
